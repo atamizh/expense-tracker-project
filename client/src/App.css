@@ -1,0 +1,519 @@
+:root {
+    --ink: #172033;
+    --muted: #7d8798;
+    --line: #e9edf3;
+    --purple: #6757e8;
+    --green: #16865c;
+    --orange: #d97736
+}
+
+.navbar {
+    height: 76px;
+    background: #fff;
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 max(calc((100% - 1120px)/2), 24px)
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font: 800 20px Manrope, sans-serif;
+    letter-spacing: -.6px
+}
+
+.brand-icon {
+    width: 36px;
+    height: 36px;
+    background: #eeeaff;
+    color: var(--purple);
+    display: grid;
+    place-items: center;
+    border-radius: 11px
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 18px
+}
+
+.welcome {
+    color: var(--muted);
+    font-size: 13px
+}
+
+.button {
+    border: 0;
+    border-radius: 10px;
+    padding: 12px 17px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: .2s
+}
+
+.button:disabled {
+    opacity: .65;
+    cursor: not-allowed
+}
+
+.button-primary {
+    background: var(--purple);
+    color: white;
+    box-shadow: 0 5px 13px #6757e82b
+}
+
+.button-primary:hover:not(:disabled) {
+    background: #5545d4;
+    transform: translateY(-1px)
+}
+
+.button-ghost {
+    background: #f4f5f9;
+    color: #475166
+}
+
+.button-small {
+    padding: 9px 12px;
+    font-size: 13px
+}
+
+.dashboard {
+    max-width: 1120px;
+    margin: 48px auto 70px;
+    padding: 0 24px
+}
+
+.page-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 28px
+}
+
+.page-heading h1 {
+    font: 800 32px Manrope, sans-serif;
+    letter-spacing: -1px;
+    margin: 6px 0
+}
+
+.muted {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 5px 0 0
+}
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 1.6px;
+    font-weight: 800;
+    color: #9aa2b1
+}
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 22px
+}
+
+.summary-card,
+.panel {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: 0 5px 22px #1c2a4510
+}
+
+.summary-card {
+    padding: 22px 24px
+}
+
+.summary-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center
+}
+
+.summary-icon.purple {
+    background: #f0edff;
+    color: #6757e8
+}
+
+.summary-icon.green {
+    background: #e8f7ef;
+    color: #16865c
+}
+
+.summary-icon.orange {
+    background: #fff1e8;
+    color: #d97736
+}
+
+.summary-card p {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 17px 0 6px
+}
+
+.summary-card h2 {
+    font: 800 25px Manrope, sans-serif;
+    margin: 0;
+    letter-spacing: -.8px
+}
+
+.panel {
+    padding: 24px;
+    margin-bottom: 20px
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 21px
+}
+
+.section-heading h2 {
+    font: 700 18px Manrope, sans-serif;
+    margin: 5px 0 0
+}
+
+.transaction-form {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+    gap: 14px;
+    align-items: end
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0
+}
+
+.field label,
+.auth-card label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #505b6e
+}
+
+.field input,
+.field select,
+.auth-card input {
+    height: 43px;
+    width: 100%;
+    border: 1px solid #e3e7ee;
+    border-radius: 9px;
+    padding: 0 12px;
+    color: var(--ink);
+    background: #fff;
+    outline: none
+}
+
+.field input:focus,
+.field select:focus,
+.auth-card input:focus {
+    border-color: #9287f3;
+    box-shadow: 0 0 0 3px #6757e817
+}
+
+.add-button {
+    grid-column: 1/-1;
+    justify-self: start;
+    margin-top: 2px
+}
+
+.count-pill {
+    font-size: 11px;
+    color: #737e90;
+    background: #f4f6f9;
+    padding: 7px 10px;
+    border-radius: 20px
+}
+
+.transaction-row {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 15px 0;
+    border-top: 1px solid #f0f2f6
+}
+
+.transaction-symbol {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border-radius: 11px
+}
+
+.income-symbol {
+    color: var(--green);
+    background: #eaf7f0
+}
+
+.expense-symbol {
+    color: var(--orange);
+    background: #fff2e9
+}
+
+.transaction-description {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1
+}
+
+.transaction-description strong {
+    font-size: 13px
+}
+
+.transaction-description span {
+    font-size: 11px;
+    color: var(--muted)
+}
+
+.transaction-row>strong {
+    font-size: 13px;
+    white-space: nowrap
+}
+
+.amount-income {
+    color: var(--green)
+}
+
+.amount-expense {
+    color: #d46b45
+}
+
+.icon-button {
+    border: 0;
+    background: transparent;
+    color: #a0a7b4;
+    padding: 7px;
+    border-radius: 7px
+}
+
+.icon-button:hover {
+    background: #fff0ed;
+    color: #d45f4b
+}
+
+.empty-state {
+    min-height: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: #a0a8b6
+}
+
+.empty-state strong {
+    font-size: 13px;
+    color: #596477
+}
+
+.empty-state span {
+    font-size: 12px
+}
+
+.auth-page {
+    min-height: calc(100vh - 140px);
+    display: grid;
+    place-items: center;
+    padding: 40px 20px
+}
+
+.auth-card {
+    width: min(100%, 430px);
+    padding: 35px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    box-shadow: 0 12px 40px #1c2a4510;
+    display: flex;
+    flex-direction: column;
+    gap: 10px
+}
+
+.auth-card h1 {
+    font: 800 25px Manrope, sans-serif;
+    letter-spacing: -.7px;
+    margin: 3px 0
+}
+
+.auth-card>.muted {
+    margin-bottom: 12px;
+    line-height: 1.6
+}
+
+.auth-card label {
+    margin-top: 7px
+}
+
+.auth-card input {
+    height: 46px
+}
+
+.full-width {
+    width: 100%;
+    margin-top: 13px;
+    height: 46px
+}
+
+.auth-switch {
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+    margin: 13px 0 0
+}
+
+.auth-switch a,
+.text-button {
+    color: var(--purple);
+    font-weight: 700
+}
+
+.alert {
+    background: #fff0ed;
+    border: 1px solid #ffdbd3;
+    color: #a74432;
+    padding: 11px 13px;
+    border-radius: 9px;
+    font-size: 12px;
+    margin: 10px 0
+}
+
+.text-button {
+    border: 0;
+    background: transparent;
+    padding: 0 4px
+}
+
+.loading-screen {
+    min-height: 65vh;
+    display: grid;
+    place-items: center;
+    color: var(--muted)
+}
+
+.footer {
+    text-align: center;
+    color: #a0a8b6;
+    font-size: 11px;
+    padding: 22px;
+    border-top: 1px solid var(--line);
+    background: #fff
+}
+
+@media(max-width:850px) {
+    .transaction-form {
+        grid-template-columns: repeat(2, 1fr)
+    }
+
+    .field-wide {
+        grid-column: 1/-1
+    }
+
+    .summary-card {
+        padding: 18px
+    }
+
+    .summary-card h2 {
+        font-size: 21px
+    }
+}
+
+@media(max-width:560px) {
+    .navbar {
+        height: 66px;
+        padding: 0 16px
+    }
+
+    .welcome {
+        display: none
+    }
+
+    .dashboard {
+        margin: 30px auto 45px;
+        padding: 0 15px
+    }
+
+    .page-heading h1 {
+        font-size: 27px
+    }
+
+    .summary-grid {
+        grid-template-columns: 1fr;
+        gap: 11px
+    }
+
+    .summary-card {
+        display: grid;
+        grid-template-columns: 42px 1fr;
+        column-gap: 12px;
+        align-items: center;
+        padding: 15px
+    }
+
+    .summary-card .summary-icon {
+        grid-row: span 2
+    }
+
+    .summary-card p {
+        margin: 0 0 4px
+    }
+
+    .summary-card h2 {
+        font-size: 20px
+    }
+
+    .panel {
+        padding: 17px
+    }
+
+    .transaction-form {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px
+    }
+
+    .field-wide {
+        grid-column: 1/-1
+    }
+
+    .add-button {
+        width: 100%
+    }
+
+    .transaction-row {
+        gap: 9px
+    }
+
+    .transaction-row>strong {
+        font-size: 11px
+    }
+
+    .transaction-description strong {
+        font-size: 12px
+    }
+
+    .auth-card {
+        padding: 25px 21px
+    }
+
+    .section-heading h2 {
+        font-size: 16px
+    }
+}
